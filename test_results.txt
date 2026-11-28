@@ -1,0 +1,13 @@
+test_completed_task_needs_date (test_tasktrack.TaskTrackTests.test_completed_task_needs_date) ... ok
+test_due_date_before_created_date (test_tasktrack.TaskTrackTests.test_due_date_before_created_date) ... ok
+test_empty_name (test_tasktrack.TaskTrackTests.test_empty_name) ... ok
+test_invalid_due_date (test_tasktrack.TaskTrackTests.test_invalid_due_date) ... ok
+test_invalid_priority (test_tasktrack.TaskTrackTests.test_invalid_priority) ... ok
+test_next_id (test_tasktrack.TaskTrackTests.test_next_id) ... ok
+test_valid_task (test_tasktrack.TaskTrackTests.test_valid_task) ... ok
+test_zero_minutes (test_tasktrack.TaskTrackTests.test_zero_minutes) ... ok
+
+----------------------------------------------------------------------
+Ran 8 tests in 0.001s
+
+OK
